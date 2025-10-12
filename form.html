@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+   <div>
+       <h3>DOM Manipulation and Event Handling Task</h3>
+   </div>
+   <form name="form1">
+       <div>
+           <label>Number 1:</label>
+           <input type="number" name="num1" id="num1">
+       </div>
+       <br>
+       
+       <div>
+           <label>Number 2:</label>
+           <input type="number" name="num2" id="num2">
+       </div>
+       <br>
+
+       <div>
+           <button type="button" id="add" style="color:green">ADD</button>
+           <button type="button" id="sub" style="color:red">SUBTRACT</button>
+           <button type="button" id="mul" style="color:blue">MULTIPLY</button>
+           <br><br>
+           <button type="button" id="div" style="color:orange">DIVIDE</button>
+           <button type="button" id="mod" style="color:pink">MODULUS</button>
+       </div>
+       <br>
+
+       <div>
+           <label>Result:</label>
+           <input type="number" name="result" id="result">    
+       </div>
+   </form>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+$(document).ready(function(){
+
+    $("#add").click(function(){
+        var a = parseFloat($("#num1").val());
+        var b = parseFloat($("#num2").val());
+        $("#result").val(a + b);
+    });
+    $("#sub").hover(
+        function(){
+            var a = parseFloat($("#num1").val());
+        var b = parseFloat($("#num2").val());
+        $("#result").val(a - b);
+        }
+    )
+    $("#mul").mousedown(function(){
+        var a = parseFloat($("#num1").val());
+        var b = parseFloat($("#num2").val());
+        $("#result").val(a * b);
+    })
+    $("#div").mouseup(function(){
+        var a = parseFloat($("#num1").val());
+        var b = parseFloat($("#num2").val());
+        $("#result").val(a/b);
+    })
+    $("#mod").mouseleave(function(){
+        var a = parseFloat($("#num1").val());
+        $("#result").val(a)
+        if (a<0){
+            $("#result").val(-a)
+        }
+    })
+});
+</script>
+</body>
+</html>

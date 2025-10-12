@@ -1,9 +1,45 @@
-.md{
-    justify-self: center;
-    align-self: center;
-    width: 120px;
-    height: 50px;
-    border: 2px solid black;
-    border-radius: 20px;
-    margin: 20px;
+.md {
+  width: 120px;
+  height: 50px;
+  border: 2px solid black;
+  border-radius: 20px;
+  margin: 10px auto;
+  padding: 10px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.cont {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+  padding: 10px;
+}
+.tb{
+    width: 80vw;
+    height: 90vh;
+    border: 1px solid black;
+    margin: 5vh 10vw 5vh 10vw;
+    overflow:scroll
+}
+li{
+font-size: 30px;
+}
+h5 {
+  width: 75vw;
+  max-height: 30vh;
+  background: black;
+  color: white;     
+}
+ li p {
+    margin: 0;
+  }
+p{
+  font-size:25px;
+  color: grey;
+}
+code{
+  font-size:18px;
 }
